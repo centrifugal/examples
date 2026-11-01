@@ -1,0 +1,32 @@
+{
+  "name": "ai-sdk-chat",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^4.7.0",
+    "playwright-core": "^1.64.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.5"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.106",
+    "@ai-sdk/react": "^4.0.163",
+    "ai": "^7.0.159",
+    "centrifuge": "^5.8.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "ws": "^8.22.1"
+  },
+  "scripts": {
+    "dev": "node --import tsx example/dev.ts",
+    "test": "node --import tsx --test --test-timeout=30000 test/compact.test.ts test/chat.test.ts",
+    "test:browser": "node --import tsx test/browser.ts",
+    "load": "node --import tsx test/load.ts",
+    "typecheck": "tsc -p ."
+  }
+}

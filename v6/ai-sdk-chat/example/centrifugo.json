@@ -1,0 +1,28 @@
+{
+  "client": {
+    "token": {
+      "hmac_secret_key": "dev-secret-change-me"
+    },
+    "allowed_origins": [
+      "*"
+    ]
+  },
+  "http_api": {
+    "key": "dev-api-key"
+  },
+  "channel": {
+    "namespaces": [
+      {
+        "name": "chat",
+        "history_size": 300,
+        "history_ttl": "10m",
+        "force_recovery": true
+      }
+    ]
+  },
+  "admin": {
+    "enabled": true,
+    "password": "admin",
+    "secret": "dev-admin-secret"
+  }
+}
